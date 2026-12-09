@@ -1,0 +1,16 @@
+# Output generati dagli script
+NP_NH_HSMM/NP_NH_HSMM_outs/
+NP_NH_HSMM/NP_NH_HSMM_PDFs/
+NP_NH_HSMM/NP_NH_HSMM_multi/
+NP_NH_HSMM/NP_NH_HSMM_chain_diag/
+NP_NH_HSMM/NP_NH_HSMM_chain_overview/
+NP_NH_HSMM/NP_NH_HSMM_decision_Real/
+Processed_Data/EDA_dataset/
+*.jld2
+!Processed_Data/cache_overpass/figure_acqua_RedFoxS18F02.jld2
+
+# File di sistema e di Julia
+.DS_Store
+Thumbs.db
+*.cov
+*.mem
